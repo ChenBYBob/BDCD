@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+results/
+data/*/
+!data/README.md
+*.npz
+.DS_Store
