@@ -1,4 +1,4 @@
-"""BDCD - Bias-Compensated Cognitive Diagnosis with cross-signed virtual exercises.
+"""BDCD - Balanced Distribution Learning for Fair Cognitive Diagnosis.
 
 Reference implementation of the model described in the paper.  One run has three stages:
 

@@ -1,6 +1,7 @@
 # BDCD
 
-Reference implementation of BDCD (bias-compensated cognitive diagnosis).
+Reference implementation of BDCD — balanced distribution learning for fair cognitive
+diagnosis.
 
 ## Requirements
 
